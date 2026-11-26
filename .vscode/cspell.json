@@ -3,7 +3,7 @@
   "version": "0.2",
   "language": "en-GB",
   "suggestionsTimeout": 5000,
-  "ignorePaths": ["CHANGELOG.md", "static/keybase.txt"],
+  "ignorePaths": ["CHANGELOG.md", "LICENSE-CC-BY-4.0", "static/keybase.txt"],
   "words": [
     "actionlock",
     "ananke",

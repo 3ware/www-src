@@ -26,3 +26,9 @@ The following resources were used to create this website:
 4. Create a [deploy key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys#set-up-deploy-keys) and add the public key to www-public.
 5. Create a GitHub Action repository secret in www-src using the private key from step 3.
 6. Create a GitHub Action in www-src to publish the site to www-public when a release is created www-src.
+
+## Licensing
+
+- Code and configuration: [MIT](../LICENSE).
+- Site content in `content/` and media in `static/img/`: [CC BY 4.0](../LICENSE-CC-BY-4.0.md).
+- The 3ware name, logo and favicon are excluded from both licenses. All rights reserved by 3ware Ltd.
