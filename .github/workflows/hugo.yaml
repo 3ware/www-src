@@ -29,7 +29,7 @@ jobs:
 
       - name: Setup Hugo
         # cspell:disable-next-line
-        uses: peaceiris/actions-hugo@v3.2.1
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
           hugo-version: ${{ steps.hugo-version.outputs.HUGO_VERSION }}
           extended: true

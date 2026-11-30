@@ -10,7 +10,7 @@ workflows:
     '.github/workflows/hugo.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'peaceiris/actions-hugo@v3.2.1'
+        - 'peaceiris/actions-hugo@v3.3.0'
     '.github/workflows/lint-and-test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.0'
@@ -76,9 +76,9 @@ dependencies:
         commit: 'sha1-84c30a85c19949d7eee79c4ff27748b70285e453'
         owner_id: 30958501
         repo_id: 187915200
-    'peaceiris/actions-hugo@v3.2.1':
-        ref: 'v3.2.1'
-        commit: 'sha1-2752ce1d29631191ea3f27c23495fa06139a5b78'
+    'peaceiris/actions-hugo@v3.3.0':
+        ref: 'v3.3.0'
+        commit: 'sha1-d1c81a15d4e6dca7086a17b9c2565cb70fd576bf'
         owner_id: 30958501
         repo_id: 187902720
     'peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1':
