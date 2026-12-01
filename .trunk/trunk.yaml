@@ -1,20 +1,20 @@
 version: 0.1
 cli:
-  version: 1.25.0
+  version: 1.29.0
 plugins:
   sources:
     - id: trunk
       ref: v1.11.0
       uri: https://github.com/trunk-io/plugins
     - id: 3ware
-      ref: v1.2.1
+      ref: v1.3.1
       uri: https://github.com/3ware/trunk-code-quality-plugins
 # Custom linters configuration for this project
 lint:
   enabled:
-    - dotenv-linter@3.3.0
-    - osv-scanner@1.9.2
-    - oxipng@9.1.4
+    - dotenv-linter@4.0.0
+    - osv-scanner@2.7.1
+    - oxipng@10.2.1
   ignore:
     # Binary images are owned by oxipng
     - linters: [pre-commit-hooks]
